@@ -1,0 +1,7 @@
+{
+  "name": "LinguaMaster AI",
+  "description": "A professional English learning assistant specializing in translation, grammar analysis, and vocabulary breakdown for text, audio, and video.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
